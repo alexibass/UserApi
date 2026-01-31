@@ -1,0 +1,35 @@
+###
+GET http://localhost:5102
+
+###
+GET http://localhost:5102/downloads
+
+###
+PUT http://localhost:5102/
+
+###
+DELETE http://localhost:5102/
+
+###
+POST http://localhost:5102/
+
+
+###
+GET http://localhost:5102/users/1/posts/hello-world
+
+###
+GET http://localhost:5102/products/42
+
+
+###
+GET http://localhost:5102/report/
+
+###
+GET http://localhost:5102/files/asdfasd asdasd
+
+
+###
+GET http://localhost:5102/search?q=dotnet&page=2
+
+###
+GET http://localhost:5102/store/electronics/5/items/12345
